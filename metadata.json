@@ -1,0 +1,6 @@
+{
+  "name": "Direct Seller Support",
+  "description": "A collaborative CRM and activity tracking system designed for Direct Sellers and Network Marketers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

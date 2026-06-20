@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "812453977162",
+    "project_id": "direct-seller-crm",
+    "storage_bucket": "direct-seller-crm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:812453977162:android:a51f463db8b6d4ddc3dab3",
+        "android_client_info": {
+          "package_name": "com.example"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDluQeWfD_o5aVNn-7SKLqjIHgYoJlXf_k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
